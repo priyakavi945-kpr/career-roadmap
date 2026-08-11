@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Career Roadmap</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Smart Career Roadmap Generator</h1>
+
+    <label>Year</label>
+    <select id="year">
+        <option>1st Year</option>
+        <option>2nd Year</option>
+        <option>3rd Year</option>
+        <option>4th Year</option>
+    </select>
+
+    <label>Department</label>
+    <select id="dept">
+        <option>ECE</option>
+        <option>CSE</option>
+        <option>EEE</option>
+        <option>Mechanical</option>
+    </select>
+
+    <label>Career Goal</label>
+    <select id="career">
+        <option>Software Developer</option>
+        <option>Data Analyst</option>
+        <option>AI Engineer</option>
+    </select>
+
+    <button onclick="generateRoadmap()">
+        Generate Roadmap
+    </button>
+
+    <div id="result"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
